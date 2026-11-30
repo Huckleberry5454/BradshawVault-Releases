@@ -1,9 +1,9 @@
 {
   "packageName": "com.bradshaw.entertainment",
-  "versionCode": 125,
-  "versionName": "0.2.24",
-  "releaseUrl": "https://github.com/Huckleberry5454/BradshawVault-Releases/releases/tag/v0.2.24",
-  "apkUrl": "https://github.com/Huckleberry5454/BradshawVault-Releases/releases/download/v0.2.24/BradshawsVault-v0.2.24.apk",
-  "sha256": "9C0E5C023829DAD089068AE93BC7324BFD42B72F57466076EC6A0539B81EB168",
-  "apkSize": 24442936
+  "versionCode": 126,
+  "versionName": "0.2.25",
+  "releaseUrl": "https://github.com/Huckleberry5454/BradshawVault-Releases/releases/tag/v0.2.25",
+  "apkUrl": "https://github.com/Huckleberry5454/BradshawVault-Releases/releases/download/v0.2.25/BradshawsVault-v0.2.25.apk",
+  "sha256": "5BC09DE1D0F0B8FD222FF9D85FA098909D22FD2C0D755DC3D34D2A5271F75734",
+  "apkSize": 24445231
 }
